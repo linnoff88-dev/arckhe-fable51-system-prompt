@@ -1,6 +1,6 @@
 # Escrever para o Fable 5.1 — regras extraídas do prompt de sistema e da orientaçêo de migraçêo
 
-Origem: módulo 2.3 do curso `fable51-system` + guias oficiais de prompting do Fable 5 / 5.1. Complementa o Dia 4 de [Arquitetura de Intençêo](https://linnoff88-dev.github.io/
+Origem: módulo 2.3 do curso `fable51-system` + guias oficiais de prompting do Fable 5 / 5.1. Complementa o Dia 4 de [Arquitetura de Intençêo](https://linnoff88-dev.github.io/arckhe-fable51-system-prompt/
 
 ## 1. Tire o andaime
 
