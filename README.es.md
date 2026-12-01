@@ -21,7 +21,7 @@ Marco para todo en este repositorio: **oficial × extraído** y **modelo × prod
 ## Qué hay aquí
 
 ```
-fable51-system-prompt/
+arckhe-fable51-system-prompt/
   README.md               este archivo
   ANALISE.md              los tres números, las 28 herramientas en 6 grupos, reglas de comportamiento, la paradoja
   INDICE-DO-DUMP.md       mapa generado del dump: 40 secciones con líneas y tamaño, herramientas y skills encontradas

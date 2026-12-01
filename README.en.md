@@ -21,7 +21,7 @@ The framework for everything in this repository: **official × extracted** and *
 ## What’s here
 
 ```
-fable51-system-prompt/
+arckhe-fable51-system-prompt/
   README.md               this file
   ANALISE.md              the three numbers, the 28 tools in 6 groups, behavior rules, the paradox
   INDICE-DO-DUMP.md       map generated from the dump: 40 sections with lines and size, tools and skills found

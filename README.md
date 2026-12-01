@@ -1,8 +1,8 @@
 # Fable 5.1 ê¢â¬â prompt de sistema (projeto de referêÂªncia)
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -27,7 +27,7 @@ Moldura para tudo neste repositêÂ³rio: **oficial êâ extraêÂ­do
 ## O que tem aqui
 
 ```
-fable51-system-prompt/
+arckhe-fable51-system-prompt/
   README.md               este arquivo
   ANALISE.md              os trêÂªs nêÂºmeros, as 28 ferramentas em 6 grupos, regras de comportamento, o paradoxo
   INDICE-DO-DUMP.md       mapa gerado do dump: 40 seêÂ§êÂµes com linhas e tamanho, ferramentas e skills encontradas
@@ -72,6 +72,6 @@ ARCKHê AI êÂ· 2026
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
