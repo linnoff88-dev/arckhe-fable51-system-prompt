@@ -57,7 +57,7 @@ Tudo datado: dump de 2026-09-02, análise de 2026-09-05. O produto muda; reaudit
 
 ## Curso
 
-- **Fable 5.1 na prática — o que mudou, como usar, como gastar menos** (3 trilhas, 9 módulos): repositório [`linnoff88-dev/fable51-system`](https://github.com/linnoff88-dev/fable51-system) · página https://linnoff88-dev.github.io/arckhe-fable51-system-prompt/fable51-system/
+- **Fable 5.1 na prática — o que mudou, como usar, como gastar menos** (3 trilhas, 9 módulos): repositório [`linnoff88-dev/fable51-system`](https://github.com/linnoff88-dev/arckhe-fable51-system) · página https://linnoff88-dev.github.io/arckhe-fable51-system-prompt/fable51-system/
 - Relacionado: **Arquitetura de Intenção — Dia 4, A Virada** (modelos que operam na intenção): https://linnoff88-dev.github.io/arckhe-fable51-system-prompt/arquitetura-de-intencao/dia-4.html
 
 ---

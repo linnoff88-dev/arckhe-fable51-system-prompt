@@ -57,7 +57,7 @@ Everything is dated: dump from 2026-09-02, analysis from 2026-09-05. The product
 
 ## Course
 
-- **Fable 5.1 in practice — what changed, how to use it, how to spend less** (3 tracks, 9 modules): repository [`linnoff88-dev/fable51-system`](https://github.com/linnoff88-dev/fable51-system) · page https://linnoff88-dev.github.io/arckhe-fable51-system-prompt/
+- **Fable 5.1 in practice — what changed, how to use it, how to spend less** (3 tracks, 9 modules): repository [`linnoff88-dev/fable51-system`](https://github.com/linnoff88-dev/arckhe-fable51-system) · page https://linnoff88-dev.github.io/arckhe-fable51-system-prompt/
 - Related: **Architecture of Intent — Day 4, The Turn** (models that operate on intent): https://linnoff88-dev.github.io/arckhe-fable51-system-prompt/
 
 ---
